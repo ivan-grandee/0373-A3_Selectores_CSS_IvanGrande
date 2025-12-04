@@ -6,56 +6,114 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CSS Selectors</title>
+    
+    <!-- REGLA 2: Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <!-- REGLA 3: Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- REGLA 4: Hoja de estilos externos -->
+    <link rel="stylesheet" href="estilos.css">
 </head>
 
 <body>
+    <!-- REGLA 3: Icono de Font Awesome -->
+    <i class="fas fa-css3-alt page-icon"></i>
+    
     <h1>CSS Selectors</h1>
     <p>A CSS selector selects the HTML element(s) you want to style.</p>
+    
+    <!-- REGLA 5: Elementos con clase selectors -->
     <div class="selectors">
         <h2>CSS Selectors</h2>
         <p>CSS selectors are used to "find" (or select) the HTML elements you want to style.</p>
         <p>We can divide CSS selectors into five categories:</p>
         <ul>
             <li>Simple selectors (select elements based on name, id, class)</li>
-            <li>Combinator selectors (select elements based on a specific relationship between them)</li>
-            <li>Pseudo-class selectors (select elements based on a certain state)
+            <!-- REGLA 1: Enlaces solicitados -->
+            <li><a href="https://www.w3schools.com/css/css_combinators.asp">Combinator selectors</a> (select elements based on a specific relationship between them)</li>
+            <li><a href="https://www.w3schools.com/css/css_pseudo_classes.asp">Pseudo-class selectors</a> (select elements based on a certain state)
             </li>
-            <li>Pseudo-elements selectors (select and style a part of an element)</li>
-            <li>Attribute selectors (select elements based on an attribute or attribute value)</li>
+            <li><a href="https://www.w3schools.com/css/css_pseudo_elements.asp">Pseudo-elements selectors</a> (select and style a part of an element)</li>
+            <li><a href="https://www.w3schools.com/css/css_attribute_selectors.asp">Attribute selectors</a> (select elements based on an attribute or attribute value)</li>
         </ul>
     </div>
     <hr>
+    
+    <!-- REGLA 4: Elementos con clase selector -->
     <h2 class="selector">The CSS <span>element</span> Selector</h2>
     <p>The element selector selects HTML elements based on the element <span>name</span> (body, p, h1, h5, a, div, etc.).</p>
     <hr>
+    
+    <!-- REGLA 4: Elementos con clase selector -->
     <h2 class="selector">The CSS <span>id</span> Selector</h2>
     <p>The id selector uses the id attribute of an HTML element to select a specific element.</p>
     <p>The id of an element is unique within a page, so the id selector is used to select one unique element!</p>
     <p>To select an element with a specific id, write a hash <span>(#)</span> character, followed by the id of the element.</p>
     <hr>
+    
+    <!-- REGLA 4: Elementos con clase selector -->
     <h2 class="selector">The CSS <span>class</span> Selector</h2>
     <p>The class selector selects HTML elements with a specific class attribute.</p>
     <p>To select elements with a specific class, write a period <span>(.)</span> character, followed by the class name.</p>
     <hr>
 
+    <!-- REGLA 6: Elemento con id universal -->
+    <!-- REGLA 7: Elemento h2 con id universal -->
     <h2 id="universal">The CSS <span>Universal</span> Selector</h2>
     <p>The universal selector <span>(*)</span> selects all HTML elements on the page.</p>
 
     <div>
+        <!-- REGLA 9: Elementos a que sean hijos directos de algún li -->
         <p>Use our <a href="https://www.w3schools.com/cssref/trysel.asp" target="_blank">CSS Selector Tester</a> to demonstrate the different selectors. </p>
     </div>
     <hr>
 
+    <!-- REGLA 11: Elementos div descendientes de elemento con id gallery -->
     <div id="gallery">
         <div>
+            <!-- REGLA 10: Elementos h3 -->
             <h3>CSS Syntax</h3>
-            <img src="./resources/regla_css.jpg" alt="">
-        </div>
-        <div>
-            <h3>All CSS Simple Selectors</h3>
-            <img src="./resources/selectors.png" alt="">
+            <!-- REGLA 12: Elementos img -->
+            <img src="./resources/regla_css.jpg" alt="CSS Syntax Rule">
         </div>
     </div>
+    <h3>All CSS Simple Selectors</h3>
+    <!-- BONUS: Tabla creada con <table> -->
+    <div class="vorde-tabla">
+        
+        <table>
+            <tr>
+                <th>Selector</th>
+                <th>Example</th>
+                <th>Description</th>
+            </tr>
+            <tr>
+                <td>.class</td>
+                <td>.intro</td>
+                <td>Selects all elements with class="intro"</td>
+            </tr>
+            <tr>
+                <td>#id</td>
+                <td>#firstname</td>
+                <td>Selects the element with id="firstname"</td>
+            </tr>
+            <tr>
+                <td>*</td>
+                <td>*</td>
+                <td>Selects all elements</td>
+            </tr>
+            <tr>
+                <td>element</td>
+                <td>p</td>
+                <td>Selects all &lt;p&gt; elements</td>
+            </tr>
+        </table>
+    </div>
+    <br>
 
 </body>
 

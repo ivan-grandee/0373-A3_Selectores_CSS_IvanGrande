@@ -1,0 +1,116 @@
+/* REGLA 4: Hoja de estilos externos */
+
+/* REGLA 1: Selector universal para cambiar el tipo de fuente */
+* {
+    font-family: 'Poppins', sans-serif; /* Fuente de Google Fonts */
+}
+
+/* REGLA 2: Elemento body con margen 0 y relleno 20% a derecha e izquierda */
+body {
+    margin: 0;
+    padding: 0 20%;
+}
+
+/* REGLA 3: Icono de página con Font Awesome */
+.page-icon {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-size: 2rem;
+    color: darkcyan;
+}
+
+/* REGLA 3: Elementos h1 subrayados, color darkcyan y alineados al centro */
+h1 {
+    text-decoration: underline;
+    color: darkcyan;
+    text-align: center;
+}
+
+/* REGLA 4: Elementos con clase selector color lightcyan */
+.selector {
+    color: lightcyan;
+}
+
+/* REGLA 5: Elementos con clase selectors */
+.selectors {
+    padding: 5%;
+    border: solid darkcyan 1px;
+    border-radius: 5px;
+}
+
+/* REGLA 6: Elemento con id universal color lightgoldenrodyellow */
+#universal {
+    color: lightgoldenrodyellow;
+}
+
+/* REGLA 7: Elementos h2 con clase selector O elementos h2 con id universal */
+h2.selector, h2#universal {
+    background-color: darkcyan;
+    padding: 1%;
+    border-radius: 5px;
+}
+
+/* REGLA 8: Elementos span */
+span {
+    font-weight: 900;
+    background-color: black;
+    color: white;
+}
+
+/* REGLA 9: Elementos a que sean hijos directos de algún li */
+li > a {
+    text-decoration: none;
+}
+
+/* REGLA 10: Elementos h3 */
+h3 {
+    background-color: rgba(0, 139, 139, 0.529);
+    padding: 0.5px;
+    border-radius: 5px;
+}
+
+/* REGLA 11: Elementos div descendientes de elemento con id gallery */
+#gallery div {
+    width: 100%;
+}
+
+/* REGLA 12: Elementos img */
+img {
+    width: 100%;
+    border: solid darkcyan 1px;
+    border-radius: 5px;
+}
+
+/* Estilos adicionales para la tabla (BONUS) */
+.vorde-tabla {
+    margin-top: 30px;
+    padding: 4px;
+    border: solid darkcyan 1px;
+    border-radius: 5px;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table, th, td {
+    border: 1px solid darkcyan;
+}
+
+th {
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    padding: 10px;
+}
+
+td {
+    padding: 8px;
+    text-align: left;
+}
+
+tr:nth-child(even) {
+    background-color: rgba(120, 120, 120, 0.1);
+}
