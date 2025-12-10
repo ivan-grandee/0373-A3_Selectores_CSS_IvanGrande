@@ -14,10 +14,7 @@ body {
 /* REGLA 3: Icono de página con Font Awesome */
 .page-icon {
     position: absolute;
-    top: 20px;
-    right: 20px;
-    font-size: 2rem;
-    color: darkcyan;
+    color: rgb(0, 135, 135);
 }
 
 /* REGLA 3: Elementos h1 subrayados, color darkcyan y alineados al centro */
@@ -68,6 +65,7 @@ h3 {
     background-color: rgba(0, 139, 139, 0.529);
     padding: 0.5px;
     border-radius: 5px;
+    font-size: small;
 }
 
 /* REGLA 11: Elementos div descendientes de elemento con id gallery */
@@ -83,7 +81,7 @@ img {
 }
 
 /* Estilos adicionales para la tabla (BONUS) */
-.vorde-tabla {
+.borde-tabla {
     margin-top: 30px;
     padding: 4px;
     border: solid darkcyan 1px;
@@ -94,6 +92,7 @@ img {
 table {
     width: 100%;
     border-collapse: collapse;
+    font-size: larger;
 }
 
 table, th, td {
@@ -111,6 +110,15 @@ td {
     text-align: left;
 }
 
+td:first-child {
+   font-style: italic;
+   
+} 
+
+
+
+
 tr:nth-child(even) {
     background-color: rgba(120, 120, 120, 0.1);
 }
+

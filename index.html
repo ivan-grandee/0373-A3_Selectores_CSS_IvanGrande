@@ -10,18 +10,17 @@
     <!-- REGLA 2: Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    
     
     <!-- REGLA 3: Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
+    <link rel="stylesheet" href="https://fontawesome.com/icons/css?f=brands&s=solid">
+    <link class=".page-icon" rel="icon" type="image/vnd.microsoft.icon" href="imagen/css-brands-solid-full (1).svg">
     <!-- REGLA 4: Hoja de estilos externos -->
     <link rel="stylesheet" href="estilos.css">
 </head>
 
 <body>
     <!-- REGLA 3: Icono de Font Awesome -->
-    <i class="fas fa-css3-alt page-icon"></i>
     
     <h1>CSS Selectors</h1>
     <p>A CSS selector selects the HTML element(s) you want to style.</p>
@@ -83,13 +82,17 @@
     </div>
     <h3>All CSS Simple Selectors</h3>
     <!-- BONUS: Tabla creada con <table> -->
-    <div class="vorde-tabla">
+    <div class="borde-tabla">
         
         <table>
             <tr>
                 <th>Selector</th>
                 <th>Example</th>
-                <th>Description</th>
+                <th>Example Description</th>
+            <tr>
+                <td>#id</td>
+                <td>#firstname</td>
+                <td>Selects the element with id="firstname"</td>
             </tr>
             <tr>
                 <td>.class</td>
@@ -97,9 +100,9 @@
                 <td>Selects all elements with class="intro"</td>
             </tr>
             <tr>
-                <td>#id</td>
-                <td>#firstname</td>
-                <td>Selects the element with id="firstname"</td>
+                <td>element.class</td>
+                <td>p.intro</td>
+                <td>Selects only &lt;p&gt; elements with class="intro"</td>
             </tr>
             <tr>
                 <td>*</td>
@@ -111,9 +114,14 @@
                 <td>p</td>
                 <td>Selects all &lt;p&gt; elements</td>
             </tr>
+            <tr>
+                <td>element, element,..</td>
+                <td>div, p</td>
+                <td>Selects all &lt;div&gt; elements and all &lt;p&gt; elements</td>
+            </tr>
         </table>
     </div>
-    <br>
+
 
 </body>
 
